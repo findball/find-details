@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINDBALL</title>
+
+  <!-- Import sporty font for the title -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0a0f0a;
+      color: #f4f4f4;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #009e3c, #006628);
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 40px;
+      font-family:sans-serif;
+      letter-spacing: 3px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: #0d150d;
+      padding: 15px 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      background: #00c853;
+      color: #fff;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      transition: 0.3s;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    nav a:hover {
+      background: #00b34a;
+      transform: scale(1.05);
+    }
+
+    /* Main Section */
+    .main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .main h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #00e676;
+    }
+
+    .main p {
+      color: #ccc;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    /* About Section */
+    #about {
+      background: #101910;
+      margin: 30px auto;
+      padding: 25px 20px;
+      border-radius: 15px;
+      max-width: 450px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+
+    #about h3 {
+      color: #00e676;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    #about p {
+      color: #b5b5b5;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: #081108;
+      color: #888;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 13px;
+      margin-top: 30px;
+    }
+
+    /* Mobile Focused */
+    @media (max-width: 600px) {
+      header {
+        font-size: 36px;
+        padding: 20px;
+      }
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav a {
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .main {
+        padding: 30px 15px;
+      }
+      #about {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>FINDBALL</header>
+
+  <nav>
+    <a href="index.html/players.html">PLAYERS</a>
+    <a href="selection.html">TEAMS</a>
+    <a href="register.html">REGISTER</a>
+  </nav>
+
+  <section class="main">
+    <h2>Welcome to FINDBALL ⚽</h2>
+    <p>Find local football players and teams easily. Built for footballers, by footballers — all from your mobile.</p>
+  </section>
+
+  <section id="about">
+    <h3>About FINDBALL</h3>
+    <p>FINDBALL connects football players, teams, and fans across Kerala and beyond. Whether you're looking for a player, a club, or just to explore — we've got you covered.</p>
+  </section>
+
+  <footer>
+    © 2025 FINDBALL | Made with ⚽ Passion
+  </footer>
+
+</body>
+</html>
